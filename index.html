@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Scholē Research Collective (SRC) — 纯粹求知的独立学术共同体</title>
-  <meta name="description" content="Scholē Research Collective (SRC)：由关系熟稔的同门发起的小规模独立学术共同体，免于功利劳作，专注于纯粹求知与自由探索。" />
+  <meta name="description" content="Scholē Research Collective (SRC)：由关系熟稔的同门发起的小规模独立学术共同体，免于功利劳作，专注于纯粹求知与自由研讨协作。" />
   <meta property="og:title" content="Scholē Research Collective (SRC)" />
   <meta property="og:description" content="Keeping raw curiosity alive beyond institutions, metrics, and career pressures." />
   <meta property="og:type" content="website" />
@@ -28,7 +28,7 @@
 
   <header class="site-header" id="top">
     <div class="header-inner">
-      <a href="#top" class="brand" aria-label="Scholē Research Collective 首页">
+      <a href="#charter" class="brand" data-view-trigger="charter" aria-label="Scholē Research Collective 首页">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
             <circle cx="20" cy="20" r="16.5" stroke="currentColor" stroke-width="1.4" stroke-dasharray="84 12" stroke-linecap="round"/>
@@ -43,213 +43,228 @@
         </span>
       </a>
 
-      <nav class="site-nav" aria-label="页面导航">
-        <a href="#motivation" class="nav-link">缘起</a>
-        <a href="#principles" class="nav-link">理念</a>
-        <a href="#practice" class="nav-link">规范</a>
-        <a href="#epilogue" class="nav-link">结语</a>
+      <nav class="site-nav" aria-label="主导航">
+        <button type="button" class="nav-tab is-active" data-view-tab="charter">组织纲领</button>
+        <button type="button" class="nav-tab" data-view-tab="topics">研讨广场</button>
+        <button type="button" class="nav-tab" data-view-tab="launch">发起课题</button>
+        <button type="button" class="nav-tab" data-view-tab="mine">我的</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="peer-chip" id="headerAuthBtn" aria-label="同门身份登录或编辑">
+          <span class="peer-chip-avatar" id="headerAvatarWrap">SRC</span>
+          <span class="peer-chip-label" id="headerAuthLabel">同门进入</span>
+        </button>
+
         <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换阅读模式" title="切换纸墨 / 夜读模式">
           <span class="theme-icon theme-icon-sun" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="4"></circle>
               <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
             </svg>
           </span>
           <span class="theme-icon theme-icon-moon" aria-hidden="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
             </svg>
           </span>
           <span class="theme-label" id="themeLabel">夜读</span>
         </button>
-      </nav>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero-eyebrow">
-          <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span>INDEPENDENT ACADEMIC COLLECTIVE · CHARTER</span>
-        </div>
-
-        <h1 class="hero-title">
-          Scholē Research Collective
-          <span class="hero-abbr">（SRC）</span>
-        </h1>
-
-        <div class="etymology-box">
-          <div class="etymology-greek" lang="el" aria-label="Greek word Schole">σχολή</div>
-          <p class="etymology-desc">
-            <strong>Scholē</strong>：源自古希腊语 <em>Scholē</em>（“学者”与“学院”的词源，本义为免于功利劳作、专注于纯粹求知的闲暇）。
-          </p>
-        </div>
-
-        <blockquote class="manifesto-en" lang="en">
-          <p>
-            Founded by a small circle of close academic peers, this collective exists for one simple reason: to keep raw curiosity alive beyond institutions, metrics, and career pressures. Free from deliverables, titles, and disciplinary borders, we gather to share ideas, question the unfamiliar, and pursue inquiry purely for the joy of understanding.
-          </p>
-        </blockquote>
-
-        <div class="hero-divider" aria-hidden="true">
-          <span class="divider-line"></span>
-          <span class="divider-glyph">✦</span>
-          <span class="divider-line"></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section reveal" id="motivation">
-      <div class="container">
-        <div class="section-meta">
-          <span class="section-num">01</span>
-          <span class="section-en">MOTIVATION</span>
-        </div>
-        <h2 class="section-title">组织成立动机</h2>
-
-        <div class="prose-block">
-          <p class="lead-paragraph">
-            各自步入不同的人生阶段后，我们难免要面对现实的重量——生计、考核、职称、项目与各种以结果为导向的衡量标准。在这样的节奏里，最初踏入学术之门时那种单纯因为“有趣”而追问到底的冲动，很容易被一点点磨平。
-          </p>
-          <p>
-            然而，经历过许多事情之后，我们依然发现，自己心底对未知的悸动并未熄灭。遇到精妙的构思仍会欣喜，看到陌生领域的前沿问题仍忍不住想一探究竟。正是这份不甘冷却的热情，让我们这群彼此熟悉、相互信任的师兄师弟重新聚在一起，成立这个小小的学术共同体。
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tinted reveal" id="principles">
-      <div class="container">
-        <div class="section-meta">
-          <span class="section-num">02</span>
-          <span class="section-en">PRINCIPLES &amp; BOUNDARY</span>
-        </div>
-        <h2 class="section-title">在这里</h2>
-
-        <div class="principles-grid">
-          <article class="principle-card">
-            <div class="principle-header">
-              <span class="principle-index">01</span>
-              <span class="principle-tag">去功利</span>
-            </div>
-            <p class="principle-text">
-              不谈职称评审、项目指标、论文数量或求职背书。
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <div class="principle-header">
-              <span class="principle-index">02</span>
-              <span class="principle-tag">无边界</span>
-            </div>
-            <p class="principle-text">
-              不设学科壁垒，也不论深浅高低。无论是自己深耕多年的专业方向，还是完全陌生的新兴领域，都可以坦然抛出问题、发起探索。
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <div class="principle-header">
-              <span class="principle-index">03</span>
-              <span class="principle-tag">重思辨</span>
-            </div>
-            <p class="principle-text">
-              允许不成熟的直觉，允许没有结论的漫谈，也允许半途而废的尝试。比起最终能否形成可见的成果，我们更珍视逻辑推演的严谨、坦诚平等的质疑，以及思想碰撞本身的愉悦。
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <div class="principle-header">
-              <span class="principle-index">04</span>
-              <span class="principle-tag">留独思</span>
-            </div>
-            <p class="principle-text">
-              不追求高频率的活跃，不必每天、每月、每时每刻保持分享。我们尊重每个人的现实生活与思考节奏，不打卡、不催促、不制造任何参与焦虑，允许大家在静默中拥有充分独立思考的空间。
-            </p>
-          </article>
-        </div>
-
-        <aside class="boundary-callout" aria-label="组织边界说明">
-          <div class="boundary-label">
-            <span class="boundary-badge">注意</span>
-            <span class="boundary-en">BOUNDARY OF INQUIRY</span>
+    <!-- ================= VIEW 1: 组织纲领 ================= -->
+    <div id="view-charter" class="view-panel is-active">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>INDEPENDENT ACADEMIC COLLECTIVE · CHARTER &amp; WORKSPACE</span>
           </div>
-          <p class="boundary-text">
-            SRC 始终聚焦于成员<strong>个人真正想探究的问题</strong>。这里不是任何单位或团队的延伸，因此请勿将所在课题组的既定研究任务、或由学生主导的研究课题代入讨论，以维护共同体的纯粹性与成立初衷。
-          </p>
-        </aside>
-      </div>
-    </section>
 
-    <section class="section reveal" id="practice">
-      <div class="container">
-        <div class="section-meta">
-          <span class="section-num">03</span>
-          <span class="section-en">PRACTICE &amp; PROTOCOL</span>
+          <h1 class="hero-title">
+            Scholē Research Collective
+            <span class="hero-abbr">（SRC）</span>
+          </h1>
+
+          <div class="etymology-box">
+            <div class="etymology-greek" lang="el" aria-label="Greek word Schole">σχολή</div>
+            <p class="etymology-desc">
+              <strong>Scholē</strong>：源自古希腊语 <em>Scholē</em>（“学者”与“学院”的词源，本义为免于功利劳作、专注于纯粹求知的闲暇）。
+            </p>
+          </div>
+
+          <blockquote class="manifesto-en" lang="en">
+            <p>
+              Founded by a small circle of close academic peers, this collective exists for one simple reason: to keep raw curiosity alive beyond institutions, metrics, and career pressures. Free from deliverables, titles, and disciplinary borders, we gather to share ideas, question the unfamiliar, and pursue inquiry purely for the joy of understanding.
+            </p>
+          </blockquote>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn-primary" data-view-trigger="topics">进入研讨广场 →</button>
+            <button type="button" class="btn-outline" data-view-trigger="launch">发起新课题</button>
+            <span class="sync-status-pill" id="charterSyncBadge">本地演示 / 云端就绪</span>
+          </div>
+
+          <div class="hero-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-glyph">✦</span>
+            <span class="divider-line"></span>
+          </div>
         </div>
-        <h2 class="section-title">日常形态与讨论规范</h2>
+      </section>
 
-        <div class="protocol-list">
-          <article class="protocol-item">
-            <div class="protocol-marker">
-              <span class="protocol-number">01</span>
-              <span class="protocol-line" aria-hidden="true"></span>
-            </div>
-            <div class="protocol-content">
-              <h3 class="protocol-heading">日常随心分享</h3>
-              <p>
-                日常可随心分享一篇令人眼前一亮的论文、一则值得玩味的科研讯息，或一个刚冒头的零散念头，有感而发，无感则静。
-              </p>
-            </div>
-          </article>
+      <section class="section" id="motivation">
+        <div class="container">
+          <div class="section-meta">
+            <span class="section-num">01</span>
+            <span class="section-en">MOTIVATION</span>
+          </div>
+          <h2 class="section-title">组织成立动机</h2>
 
-          <article class="protocol-item">
-            <div class="protocol-marker">
-              <span class="protocol-number">02</span>
-              <span class="protocol-line" aria-hidden="true"></span>
-            </div>
-            <div class="protocol-content">
-              <h3 class="protocol-heading">正式研究讨论会</h3>
-              <p>
-                若希望真正发起一场线上或线下的研究讨论会，须以发起人本人较为严谨、深刻的独立思考为前提。为尊重彼此的时间并保障讨论深度，发起前原则上应完成以下准备：
-              </p>
+          <div class="prose-block">
+            <p class="lead-paragraph">
+              各自步入不同的人生阶段后，我们难免要面对现实的重量——生计、考核、职称、项目与各种以结果为导向的衡量标准。在这样的节奏里，最初踏入学术之门时那种单纯因为“有趣”而追问到底的冲动，很容易被一点点磨平。
+            </p>
+            <p>
+              然而，经历过许多事情之后，我们依然发现，自己心底对未知的悸动并未熄灭。遇到精妙的构思仍会欣喜，看到陌生领域的前沿问题仍忍不住想一探究竟。正是这份不甘冷却的热情，让我们这群彼此熟悉、相互信任的师兄师弟重新聚在一起，成立这个小小的学术共同体。
+            </p>
+          </div>
+        </div>
+      </section>
 
-              <div class="stages-grid">
-                <div class="stage-card">
-                  <div class="stage-step">STEP I</div>
-                  <div class="stage-name">Survey</div>
-                  <p class="stage-desc">梳理相关背景、核心脉络与已有工作的局限；</p>
-                </div>
+      <section class="section section-tinted" id="principles">
+        <div class="container">
+          <div class="section-meta">
+            <span class="section-num">02</span>
+            <span class="section-en">PRINCIPLES &amp; BOUNDARY</span>
+          </div>
+          <h2 class="section-title">在这里</h2>
 
-                <div class="stage-card">
-                  <div class="stage-step">STEP II</div>
-                  <div class="stage-name">System Model</div>
-                  <p class="stage-desc">搭建清晰的系统模型或基本分析框架；</p>
-                </div>
-
-                <div class="stage-card">
-                  <div class="stage-step">STEP III</div>
-                  <div class="stage-name">Problem Formulation</div>
-                  <p class="stage-desc">给出明确、严谨的问题刻画与核心研究问题。</p>
-                </div>
+          <div class="principles-grid">
+            <article class="principle-card">
+              <div class="principle-header">
+                <span class="principle-index">01</span>
+                <span class="principle-tag">去功利</span>
               </div>
+              <p class="principle-text">
+                不谈职称评审、项目指标、论文数量或求职背书。
+              </p>
+            </article>
 
-              <div class="template-actions">
-                <button type="button" class="btn-outline" id="toggleTemplateBtn" aria-expanded="false" aria-controls="templateDrawer">
-                  查看议题发起模板（Markdown）
-                </button>
-                <button type="button" class="btn-subtle" id="copyTemplateBtn">
-                  复制模板
-                </button>
+            <article class="principle-card">
+              <div class="principle-header">
+                <span class="principle-index">02</span>
+                <span class="principle-tag">无边界</span>
               </div>
+              <p class="principle-text">
+                不设学科壁垒，也不论深浅高低。无论是自己深耕多年的专业方向，还是完全陌生的新兴领域，都可以坦然抛出问题、发起探索。
+              </p>
+            </article>
 
-              <div class="template-drawer" id="templateDrawer" hidden>
-                <pre class="template-code"><code id="proposalTemplateText"># [议题标题] — SRC 讨论提案
+            <article class="principle-card">
+              <div class="principle-header">
+                <span class="principle-index">03</span>
+                <span class="principle-tag">重思辨</span>
+              </div>
+              <p class="principle-text">
+                允许不成熟的直觉，允许没有结论的漫谈，也允许半途而废的尝试。比起最终能否形成可见的成果，我们更珍视逻辑推演的严谨、坦诚平等的质疑，以及思想碰撞本身的愉悦。
+              </p>
+            </article>
+
+            <article class="principle-card">
+              <div class="principle-header">
+                <span class="principle-index">04</span>
+                <span class="principle-tag">留独思</span>
+              </div>
+              <p class="principle-text">
+                不追求高频率的活跃，不必每天、每月、每时每刻保持分享。我们尊重每个人的现实生活与思考节奏，不打卡、不催促、不制造任何参与焦虑，允许大家在静默中拥有充分独立思考的空间。
+              </p>
+            </article>
+          </div>
+
+          <aside class="boundary-callout" aria-label="组织边界说明">
+            <div class="boundary-label">
+              <span class="boundary-badge">注意</span>
+              <span class="boundary-en">BOUNDARY OF INQUIRY</span>
+            </div>
+            <p class="boundary-text">
+              SRC 始终聚焦于成员<strong>个人真正想探究的问题</strong>。这里不是任何单位或团队的延伸，因此请勿将所在课题组的既定研究任务、或由学生主导的研究课题代入讨论，以维护共同体的纯粹性与成立初衷。
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="practice">
+        <div class="container">
+          <div class="section-meta">
+            <span class="section-num">03</span>
+            <span class="section-en">PRACTICE &amp; OPEN-SOURCE COLLABORATION</span>
+          </div>
+          <h2 class="section-title">日常形态与讨论规范</h2>
+
+          <div class="protocol-list">
+            <article class="protocol-item">
+              <div class="protocol-marker">
+                <span class="protocol-number">01</span>
+                <span class="protocol-line" aria-hidden="true"></span>
+              </div>
+              <div class="protocol-content">
+                <h3 class="protocol-heading">日常随心分享</h3>
+                <p>
+                  日常可随心分享一篇令人眼前一亮的论文、一则值得玩味的科研讯息，或一个刚冒头的零散念头，有感而发，无感则静。
+                </p>
+              </div>
+            </article>
+
+            <article class="protocol-item">
+              <div class="protocol-marker">
+                <span class="protocol-number">02</span>
+                <span class="protocol-line" aria-hidden="true"></span>
+              </div>
+              <div class="protocol-content">
+                <h3 class="protocol-heading">正式研究讨论会</h3>
+                <p>
+                  若希望真正发起一场线上或线下的研究讨论会，须以发起人本人较为严谨、深刻的独立思考为前提。为尊重彼此的时间并保障讨论深度，发起前原则上应完成以下准备：
+                </p>
+
+                <div class="stages-grid">
+                  <div class="stage-card">
+                    <div class="stage-step">STEP I</div>
+                    <div class="stage-name">Survey</div>
+                    <p class="stage-desc">梳理相关背景、核心脉络与已有工作的局限；</p>
+                  </div>
+
+                  <div class="stage-card">
+                    <div class="stage-step">STEP II</div>
+                    <div class="stage-name">System Model</div>
+                    <p class="stage-desc">搭建清晰的系统模型或基本分析框架；</p>
+                  </div>
+
+                  <div class="stage-card">
+                    <div class="stage-step">STEP III</div>
+                    <div class="stage-name">Problem Formulation</div>
+                    <p class="stage-desc">给出明确、严谨的问题刻画与核心研究问题。</p>
+                  </div>
+                </div>
+
+                <div class="template-actions">
+                  <button type="button" class="btn-outline" id="toggleTemplateBtn" aria-expanded="false" aria-controls="templateDrawer">
+                    查看议题发起模板（Markdown）
+                  </button>
+                  <button type="button" class="btn-subtle" id="copyTemplateBtn">
+                    复制模板
+                  </button>
+                </div>
+
+                <div class="template-drawer" id="templateDrawer" hidden>
+                  <pre class="template-code"><code id="proposalTemplateText"># [议题标题] — SRC 讨论提案
 
 - 发起人：
 - 领域关键词：
 - 讨论形式：线上 / 线下（预计时长）
-- 纯粹自驱声明：本议题源于个人学术兴趣，非课题组既定任务或学生主导课题。
 
 ## 1. Survey（背景与文献脉络）
 - 问题缘起与直觉：
@@ -264,45 +279,268 @@
 - 核心研究问题 / 优化目标 / 猜想：
 - 希望在讨论中重点碰撞的 2–3 个问题：
 
-## 4. 参考资料与预习材料
-- [待上传至 SRC 微信小程序 / 附关键论文链接]</code></pre>
+## 4. 在线 LaTeX 与预习材料
+- Overleaf / LaTeX 链接：
+- 附件：PDF 论文/草稿、仿真代码包</code></pre>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="protocol-item">
-            <div class="protocol-marker">
-              <span class="protocol-number">03</span>
-            </div>
-            <div class="protocol-content">
-              <div class="protocol-heading-row">
-                <h3 class="protocol-heading">材料沉淀与共享</h3>
-                <span class="status-pill">SRC 微信小程序 · 规划中</span>
+            <article class="protocol-item">
+              <div class="protocol-marker">
+                <span class="protocol-number">03</span>
               </div>
-              <p>
-                正式讨论的相关预习材料、笔记与文档，可提前上传至我们后续开发的 <strong>SRC 微信小程序</strong>，便于大家在会前异步阅读、会后回顾沉淀。
+              <div class="protocol-content">
+                <div class="protocol-heading-row">
+                  <h3 class="protocol-heading">在线协作、四阶段参与与全开源署名</h3>
+                  <span class="status-pill">已在本站集成</span>
+                </div>
+                <p>
+                  正式讨论的在线 LaTeX 链接、PDF 预习材料与代码文件可直接发布至本站 <strong>研讨广场</strong>。课题按 <strong>Idea 与 Model 确定 → Method → 论文写作 → Rebuttal / Response Letter</strong> 四个阶段开放协作；非发起人可在任意阶段一键参与成为共同研究者。若课题最终发表，原则上按参与程度署名，且参与署名的论文须遵循<strong>全开源原则（论文 LaTeX 源码、实验数据、源代码）</strong>。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="epilogue" id="epilogue">
+        <div class="epilogue-glow" aria-hidden="true"></div>
+        <div class="container epilogue-inner">
+          <div class="epilogue-ornament" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M14 2L16.3 11.7L26 14L16.3 16.3L14 26L11.7 16.3L2 14L11.7 11.7L14 2Z" fill="var(--accent-ember)" fill-opacity="0.88"/>
+            </svg>
+          </div>
+          <p class="epilogue-text">
+            平台会变，身份会变，但对世界的好奇心不必随之退场。愿这里成为我们共同守护的一点微光——不为任何外在的尺子而存在，只为在漫长岁月里，依然保有一双愿意凝视未知的眼睛。
+          </p>
+          <div class="epilogue-signature">Scholē Research Collective · SRC</div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= VIEW 2: 研讨广场 ================= -->
+    <div id="view-topics" class="view-panel">
+      <section class="workspace-hero">
+        <div class="container">
+          <div class="workspace-header-row">
+            <div>
+              <div class="section-meta">
+                <span class="section-num">HUB</span>
+                <span class="section-en">RESEARCH COLLOQUIUM</span>
+              </div>
+              <h1 class="workspace-title">SRC 研讨课题广场</h1>
+              <p class="workspace-subtitle">
+                自由浏览同门发起的研究课题，点击任意课题查看在线 LaTeX、PDF 与代码资料，并按阶段一键参与成为共同研究者。
               </p>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
+            <div class="workspace-header-cta">
+              <button type="button" class="btn-primary" data-view-trigger="launch">+ 发起研讨课题</button>
+            </div>
+          </div>
 
-    <section class="epilogue reveal" id="epilogue">
-      <div class="epilogue-glow" aria-hidden="true"></div>
-      <div class="container epilogue-inner">
-        <div class="epilogue-ornament" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-            <path d="M14 2L16.3 11.7L26 14L16.3 16.3L14 26L11.7 16.3L2 14L11.7 11.7L14 2Z" fill="var(--accent-ember)" fill-opacity="0.88"/>
-          </svg>
+          <div class="opensource-banner">
+            <div class="opensource-banner-top">
+              <span class="opensource-pill">署名与全开源约定</span>
+              <span class="opensource-tagline">论文 LaTeX 源码 · 实验数据 · 源代码全开源</span>
+            </div>
+            <p class="opensource-banner-text">
+              若研讨课题最终发表（Publish），原则上根据每位成员参与该课题的实际程度署名。为消除彼此顾虑、坚守纯粹求知氛围，参与署名的论文须遵循全开源原则，公开论文 LaTeX 源码、实验数据与源代码。
+            </p>
+          </div>
         </div>
-        <p class="epilogue-text">
-          平台会变，身份会变，但对世界的好奇心不必随之退场。愿这里成为我们共同守护的一点微光——不为任何外在的尺子而存在，只为在漫长岁月里，依然保有一双愿意凝视未知的眼睛。
-        </p>
-        <div class="epilogue-signature">Scholē Research Collective · SRC</div>
-      </div>
-    </section>
+      </section>
+
+      <section class="workspace-body">
+        <div class="container">
+          <div class="toolbar">
+            <div class="search-box">
+              <input
+                type="search"
+                id="topicSearchInput"
+                class="search-input"
+                placeholder="搜索研究名称、研究领域、发起人称呼或关键词..."
+                aria-label="搜索研讨课题"
+              />
+            </div>
+            <div class="sync-indicator" id="topicsSyncState">已就绪</div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">领域</span>
+            <div class="pill-row" id="fieldFilterRow"></div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">阶段</span>
+            <div class="pill-row" id="stageFilterRow"></div>
+          </div>
+
+          <div class="list-meta-row">
+            <span id="topicsCountLabel">共 0 项研讨课题</span>
+            <button type="button" class="text-btn" id="refreshTopicsBtn">刷新列表 ↻</button>
+          </div>
+
+          <div class="topics-grid" id="topicsListContainer"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= VIEW 3: 发起课题 ================= -->
+    <div id="view-launch" class="view-panel">
+      <section class="workspace-hero">
+        <div class="container">
+          <div class="section-meta">
+            <span class="section-num">INITIATE</span>
+            <span class="section-en">NEW RESEARCH TOPIC</span>
+          </div>
+          <h1 class="workspace-title">发起一个研讨课题</h1>
+          <p class="workspace-subtitle">
+            保持开放、轻松的交流氛围：填入你正在思考的研究问题、在线 LaTeX 链接与相关材料，即可向同门分享并开启四阶段协作。
+          </p>
+        </div>
+      </section>
+
+      <section class="workspace-body">
+        <div class="container container-narrow">
+          <div class="initiator-bar" id="launchInitiatorBar"></div>
+
+          <form id="launchTopicForm" class="editor-card" novalidate>
+            <div class="form-section-title">课题基本信息</div>
+
+            <div class="form-field">
+              <label for="inputTopicTitle" class="form-label">研究名称 <span class="req">*</span></label>
+              <input
+                type="text"
+                id="inputTopicTitle"
+                class="form-input"
+                placeholder="例如：多源时敏网络中面向语义新鲜度的分布式调度机制"
+                maxlength="120"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label">研究领域 <span class="req">*</span></label>
+              <div class="selectable-pills" id="launchFieldPills"></div>
+              <input
+                type="text"
+                id="inputCustomField"
+                class="form-input"
+                placeholder="或直接输入任意跨学科领域（如：量子信息、计算生物学）"
+                maxlength="40"
+              />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label">当前所处阶段</label>
+              <div class="stage-picker-grid" id="launchStagePicker"></div>
+            </div>
+
+            <div class="form-field">
+              <label for="inputTopicSummary" class="form-label">研究思路与背景摘要 <span class="req">*</span></label>
+              <textarea
+                id="inputTopicSummary"
+                class="form-textarea"
+                rows="5"
+                placeholder="可围绕 Survey（文献脉络）、System Model（系统模型）与 Problem Formulation（问题刻画）展开，也欢迎记录尚在打磨的思考。"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-divider"></div>
+            <div class="form-section-title">在线 LaTeX 与资料上传</div>
+
+            <div class="form-field">
+              <label for="inputLatexUrl" class="form-label">在线 LaTeX 链接分享（Overleaf / CoCalc 等）</label>
+              <input
+                type="url"
+                id="inputLatexUrl"
+                class="form-input"
+                placeholder="https://www.overleaf.com/read/..."
+              />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label">PDF 文件上传（调研文档、推导笔记、论文草稿）</label>
+              <label class="upload-dropzone" for="inputPdfFiles">
+                <input type="file" id="inputPdfFiles" accept=".pdf,application/pdf" multiple hidden />
+                <span class="upload-drop-title">+ 选择或拖入 PDF 文件</span>
+                <span class="upload-drop-hint">支持同时添加多个 PDF，发布后同门可直接预览或下载</span>
+              </label>
+              <div class="uploaded-list" id="launchPdfList"></div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label">代码文件上传（仿真脚本、实验源码压缩包等）</label>
+              <label class="upload-dropzone" for="inputCodeFiles">
+                <input
+                  type="file"
+                  id="inputCodeFiles"
+                  accept=".zip,.tar,.gz,.tgz,.py,.m,.ipynb,.c,.cpp,.h,.ts,.js,.tex,.json,.csv,.txt,.md"
+                  multiple
+                  hidden
+                />
+                <span class="upload-drop-title">+ 选择或拖入代码文件 / 压缩包</span>
+                <span class="upload-drop-hint">支持 .zip / .py / .m / .ipynb / .tex / .csv 等常见科研代码格式</span>
+              </label>
+              <div class="uploaded-list" id="launchCodeList"></div>
+            </div>
+
+            <p class="open-atmosphere-note">
+              开放分享，自由探讨：若最终形成发表成果，默认按参与程度署名，并遵循论文 LaTeX 源码、实验数据与源代码全开源约定。
+            </p>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-primary btn-lg" id="launchSubmitBtn">发布研讨课题</button>
+              <button type="button" class="btn-outline" data-view-trigger="topics">返回研讨广场</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= VIEW 4: 我的档案 ================= -->
+    <div id="view-mine" class="view-panel">
+      <section class="workspace-hero">
+        <div class="container">
+          <div class="section-meta">
+            <span class="section-num">PROFILE</span>
+            <span class="section-en">MY RESEARCH ARCHIVE</span>
+          </div>
+          <h1 class="workspace-title">我的学术档案</h1>
+          <p class="workspace-subtitle">
+            管理同门称呼与头像，集中查看自己发起的研讨课题与参与的各个研究阶段。
+          </p>
+        </div>
+      </section>
+
+      <section class="workspace-body">
+        <div class="container">
+          <div class="profile-summary-card" id="mineProfileCard"></div>
+
+          <div class="mine-stats-grid" id="mineStatsGrid"></div>
+
+          <div class="mine-tabs">
+            <button type="button" class="mine-tab is-active" data-mine-tab="initiated">我发起的课题</button>
+            <button type="button" class="mine-tab" data-mine-tab="joined">我参与的阶段</button>
+            <button type="button" class="mine-tab" data-mine-tab="guide">使用说明</button>
+          </div>
+
+          <div id="mineTabContent"></div>
+        </div>
+      </section>
+    </div>
   </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-tabbar" aria-label="移动端导航">
+    <button type="button" class="mobile-tab is-active" data-view-tab="charter">纲领</button>
+    <button type="button" class="mobile-tab" data-view-tab="topics">研讨广场</button>
+    <button type="button" class="mobile-tab" data-view-tab="launch">发起课题</button>
+    <button type="button" class="mobile-tab" data-view-tab="mine">我的</button>
+  </nav>
 
   <footer class="site-footer">
     <div class="container footer-inner">
@@ -314,10 +552,89 @@
       <div class="footer-actions">
         <button type="button" class="footer-link-btn" id="copyCharterBtn">复制完整纲领</button>
         <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" class="footer-link-btn" id="copyGuideBtn">复制网站使用说明</button>
+        <span class="footer-sep" aria-hidden="true">·</span>
         <a href="#top" class="footer-link">回到顶部 ↑</a>
       </div>
     </div>
   </footer>
+
+  <!-- ================= MODAL: 同门暗号登录 / 编辑资料 ================= -->
+  <div class="modal-backdrop" id="authModal" hidden role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-panel modal-panel-sm">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="authModalTitle">同门身份进入 · SRC</h2>
+          <p class="modal-sub">输入群内约定的同门暗号并设置称呼与头像，即可发起课题与参与各阶段研究</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="authModal" aria-label="关闭">×</button>
+      </div>
+
+      <form id="authForm" class="modal-body" novalidate>
+        <div class="avatar-picker-block">
+          <div class="avatar-preview-wrap" id="authAvatarPreview"></div>
+          <div class="avatar-picker-controls">
+            <label class="btn-outline btn-sm" for="authAvatarFile">
+              <input type="file" id="authAvatarFile" accept="image/*" hidden />
+              上传自定义头像
+            </label>
+            <div class="preset-avatar-row" id="presetAvatarRow"></div>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="authInviteCode" class="form-label">同门暗号 <span class="req">*</span></label>
+          <input
+            type="text"
+            id="authInviteCode"
+            class="form-input"
+            placeholder="请输入 SRC 群内约定暗号（默认：schole2026）"
+            autocomplete="off"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="authNickname" class="form-label">我的称呼 <span class="req">*</span></label>
+          <input
+            type="text"
+            id="authNickname"
+            class="form-input"
+            placeholder="例如：陈师兄、林师弟、孙老师"
+            maxlength="30"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="authBio" class="form-label">研究兴趣 / 个人签名（选填）</label>
+          <input
+            type="text"
+            id="authBio"
+            class="form-input"
+            placeholder="例如：时敏网络、算法博弈、医工交叉"
+            maxlength="60"
+          />
+        </div>
+
+        <div class="modal-footer-actions">
+          <button type="submit" class="btn-primary btn-full">确认进入 SRC</button>
+          <button type="button" class="text-btn danger-text" id="authLogoutBtn" hidden>退出当前身份</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: 课题详情与四阶段协作 ================= -->
+  <div class="modal-backdrop" id="detailModal" hidden role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-panel modal-panel-lg">
+      <div class="modal-header">
+        <div class="detail-header-badges" id="detailHeaderBadges"></div>
+        <button type="button" class="modal-close" data-close-modal="detailModal" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
