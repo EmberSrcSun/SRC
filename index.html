@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scholē Research Collective (SRC) — 纯粹求知的独立学术共同体</title>
+  <meta name="description" content="Scholē Research Collective (SRC)：由关系熟稔的同门发起的小规模独立学术共同体，免于功利劳作，专注于纯粹求知与自由探索。" />
+  <meta property="og:title" content="Scholē Research Collective (SRC)" />
+  <meta property="og:description" content="Keeping raw curiosity alive beyond institutions, metrics, and career pressures." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('src-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Scholē Research Collective 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="16.5" stroke="currentColor" stroke-width="1.4" stroke-dasharray="84 12" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="10.5" stroke="currentColor" stroke-opacity="0.28" stroke-width="1"/>
+            <path d="M20 10.5L22.1 17.9L29.5 20L22.1 22.1L20 29.5L17.9 22.1L10.5 20L17.9 17.9L20 10.5Z" fill="var(--accent-ember)"/>
+            <circle cx="20" cy="20" r="1.7" fill="var(--bg-page)"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-abbr">SRC</span>
+          <span class="brand-full">Scholē Research Collective</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#motivation" class="nav-link">缘起</a>
+        <a href="#principles" class="nav-link">理念</a>
+        <a href="#practice" class="nav-link">规范</a>
+        <a href="#epilogue" class="nav-link">结语</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换阅读模式" title="切换纸墨 / 夜读模式">
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="theme-label" id="themeLabel">夜读</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>INDEPENDENT ACADEMIC COLLECTIVE · CHARTER</span>
+        </div>
+
+        <h1 class="hero-title">
+          Scholē Research Collective
+          <span class="hero-abbr">（SRC）</span>
+        </h1>
+
+        <div class="etymology-box">
+          <div class="etymology-greek" lang="el" aria-label="Greek word Schole">σχολή</div>
+          <p class="etymology-desc">
+            <strong>Scholē</strong>：源自古希腊语 <em>Scholē</em>（“学者”与“学院”的词源，本义为免于功利劳作、专注于纯粹求知的闲暇）。
+          </p>
+        </div>
+
+        <blockquote class="manifesto-en" lang="en">
+          <p>
+            Founded by a small circle of close academic peers, this collective exists for one simple reason: to keep raw curiosity alive beyond institutions, metrics, and career pressures. Free from deliverables, titles, and disciplinary borders, we gather to share ideas, question the unfamiliar, and pursue inquiry purely for the joy of understanding.
+          </p>
+        </blockquote>
+
+        <div class="hero-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-glyph">✦</span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="motivation">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-num">01</span>
+          <span class="section-en">MOTIVATION</span>
+        </div>
+        <h2 class="section-title">组织成立动机</h2>
+
+        <div class="prose-block">
+          <p class="lead-paragraph">
+            各自步入不同的人生阶段后，我们难免要面对现实的重量——生计、考核、职称、项目与各种以结果为导向的衡量标准。在这样的节奏里，最初踏入学术之门时那种单纯因为“有趣”而追问到底的冲动，很容易被一点点磨平。
+          </p>
+          <p>
+            然而，经历过许多事情之后，我们依然发现，自己心底对未知的悸动并未熄灭。遇到精妙的构思仍会欣喜，看到陌生领域的前沿问题仍忍不住想一探究竟。正是这份不甘冷却的热情，让我们这群彼此熟悉、相互信任的师兄师弟重新聚在一起，成立这个小小的学术共同体。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted reveal" id="principles">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-num">02</span>
+          <span class="section-en">PRINCIPLES &amp; BOUNDARY</span>
+        </div>
+        <h2 class="section-title">在这里</h2>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <div class="principle-header">
+              <span class="principle-index">01</span>
+              <span class="principle-tag">去功利</span>
+            </div>
+            <p class="principle-text">
+              不谈职称评审、项目指标、论文数量或求职背书。
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-header">
+              <span class="principle-index">02</span>
+              <span class="principle-tag">无边界</span>
+            </div>
+            <p class="principle-text">
+              不设学科壁垒，也不论深浅高低。无论是自己深耕多年的专业方向，还是完全陌生的新兴领域，都可以坦然抛出问题、发起探索。
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-header">
+              <span class="principle-index">03</span>
+              <span class="principle-tag">重思辨</span>
+            </div>
+            <p class="principle-text">
+              允许不成熟的直觉，允许没有结论的漫谈，也允许半途而废的尝试。比起最终能否形成可见的成果，我们更珍视逻辑推演的严谨、坦诚平等的质疑，以及思想碰撞本身的愉悦。
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-header">
+              <span class="principle-index">04</span>
+              <span class="principle-tag">留独思</span>
+            </div>
+            <p class="principle-text">
+              不追求高频率的活跃，不必每天、每月、每时每刻保持分享。我们尊重每个人的现实生活与思考节奏，不打卡、不催促、不制造任何参与焦虑，允许大家在静默中拥有充分独立思考的空间。
+            </p>
+          </article>
+        </div>
+
+        <aside class="boundary-callout" aria-label="组织边界说明">
+          <div class="boundary-label">
+            <span class="boundary-badge">注意</span>
+            <span class="boundary-en">BOUNDARY OF INQUIRY</span>
+          </div>
+          <p class="boundary-text">
+            SRC 始终聚焦于成员<strong>个人真正想探究的问题</strong>。这里不是任何单位或团队的延伸，因此请勿将所在课题组的既定研究任务、或由学生主导的研究课题代入讨论，以维护共同体的纯粹性与成立初衷。
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section reveal" id="practice">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-num">03</span>
+          <span class="section-en">PRACTICE &amp; PROTOCOL</span>
+        </div>
+        <h2 class="section-title">日常形态与讨论规范</h2>
+
+        <div class="protocol-list">
+          <article class="protocol-item">
+            <div class="protocol-marker">
+              <span class="protocol-number">01</span>
+              <span class="protocol-line" aria-hidden="true"></span>
+            </div>
+            <div class="protocol-content">
+              <h3 class="protocol-heading">日常随心分享</h3>
+              <p>
+                日常可随心分享一篇令人眼前一亮的论文、一则值得玩味的科研讯息，或一个刚冒头的零散念头，有感而发，无感则静。
+              </p>
+            </div>
+          </article>
+
+          <article class="protocol-item">
+            <div class="protocol-marker">
+              <span class="protocol-number">02</span>
+              <span class="protocol-line" aria-hidden="true"></span>
+            </div>
+            <div class="protocol-content">
+              <h3 class="protocol-heading">正式研究讨论会</h3>
+              <p>
+                若希望真正发起一场线上或线下的研究讨论会，须以发起人本人较为严谨、深刻的独立思考为前提。为尊重彼此的时间并保障讨论深度，发起前原则上应完成以下准备：
+              </p>
+
+              <div class="stages-grid">
+                <div class="stage-card">
+                  <div class="stage-step">STEP I</div>
+                  <div class="stage-name">Survey</div>
+                  <p class="stage-desc">梳理相关背景、核心脉络与已有工作的局限；</p>
+                </div>
+
+                <div class="stage-card">
+                  <div class="stage-step">STEP II</div>
+                  <div class="stage-name">System Model</div>
+                  <p class="stage-desc">搭建清晰的系统模型或基本分析框架；</p>
+                </div>
+
+                <div class="stage-card">
+                  <div class="stage-step">STEP III</div>
+                  <div class="stage-name">Problem Formulation</div>
+                  <p class="stage-desc">给出明确、严谨的问题刻画与核心研究问题。</p>
+                </div>
+              </div>
+
+              <div class="template-actions">
+                <button type="button" class="btn-outline" id="toggleTemplateBtn" aria-expanded="false" aria-controls="templateDrawer">
+                  查看议题发起模板（Markdown）
+                </button>
+                <button type="button" class="btn-subtle" id="copyTemplateBtn">
+                  复制模板
+                </button>
+              </div>
+
+              <div class="template-drawer" id="templateDrawer" hidden>
+                <pre class="template-code"><code id="proposalTemplateText"># [议题标题] — SRC 讨论提案
+
+- 发起人：
+- 领域关键词：
+- 讨论形式：线上 / 线下（预计时长）
+- 纯粹自驱声明：本议题源于个人学术兴趣，非课题组既定任务或学生主导课题。
+
+## 1. Survey（背景与文献脉络）
+- 问题缘起与直觉：
+- 代表性工作与核心方法：
+- 现有研究的局限或尚未厘清之处：
+
+## 2. System Model（系统模型 / 分析框架）
+- 核心对象、假设与符号定义：
+- 模型结构或关键机制：
+
+## 3. Problem Formulation（问题刻画）
+- 核心研究问题 / 优化目标 / 猜想：
+- 希望在讨论中重点碰撞的 2–3 个问题：
+
+## 4. 参考资料与预习材料
+- [待上传至 SRC 微信小程序 / 附关键论文链接]</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <article class="protocol-item">
+            <div class="protocol-marker">
+              <span class="protocol-number">03</span>
+            </div>
+            <div class="protocol-content">
+              <div class="protocol-heading-row">
+                <h3 class="protocol-heading">材料沉淀与共享</h3>
+                <span class="status-pill">SRC 微信小程序 · 规划中</span>
+              </div>
+              <p>
+                正式讨论的相关预习材料、笔记与文档，可提前上传至我们后续开发的 <strong>SRC 微信小程序</strong>，便于大家在会前异步阅读、会后回顾沉淀。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="epilogue reveal" id="epilogue">
+      <div class="epilogue-glow" aria-hidden="true"></div>
+      <div class="container epilogue-inner">
+        <div class="epilogue-ornament" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L16.3 11.7L26 14L16.3 16.3L14 26L11.7 16.3L2 14L11.7 11.7L14 2Z" fill="var(--accent-ember)" fill-opacity="0.88"/>
+          </svg>
+        </div>
+        <p class="epilogue-text">
+          平台会变，身份会变，但对世界的好奇心不必随之退场。愿这里成为我们共同守护的一点微光——不为任何外在的尺子而存在，只为在漫长岁月里，依然保有一双愿意凝视未知的眼睛。
+        </p>
+        <div class="epilogue-signature">Scholē Research Collective · SRC</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">Scholē Research Collective (SRC)</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span class="footer-note">Pure Inquiry Beyond Metrics</span>
+      </div>
+      <div class="footer-actions">
+        <button type="button" class="footer-link-btn" id="copyCharterBtn">复制完整纲领</button>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="#top" class="footer-link">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
